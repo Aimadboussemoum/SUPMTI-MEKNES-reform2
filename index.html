@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUPMT Meknès - Refonte Moderne</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Animate.css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+<!-- Hover.css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css"/>
+
+<style>
+body {font-family: 'Segoe UI', sans-serif; scroll-behavior:smooth;}
+.navbar {transition:0.3s;}
+.hero-slide, .hero-slide-2 {height:100vh; display:flex; align-items:center; color:white;}
+.hero-slide {background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('https://images.unsplash.com/photo-1523580494863-6f3031224c94') center/cover;}
+.hero-slide-2 {background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b') center/cover;}
+.stat-card {background:white; padding:30px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+.stat-card h3 {font-size:3rem; color:#0d6efd;}
+.partner-box {padding:40px; background:white; border-radius:10px; box-shadow:0 3px 10px rgba(0,0,0,0.1); font-weight:bold;}
+footer {font-size:14px;}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">SUPMT</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#hero">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#stats">Statistiques</a></li>
+        <li class="nav-item"><a class="nav-link" href="#formations">Formations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#feedbacks">Avis</a></li>
+        <li class="nav-item"><a class="nav-link" href="#partners">Coopérations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO CAROUSEL -->
+<section id="hero" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active hero-slide text-center">
+      <div class="container animate__animated animate__fadeInDown">
+        <h1 class="display-4 fw-bold">Bienvenue à SUPMT Meknès</h1>
+        <p>Former les leaders de demain</p>
+      </div>
+    </div>
+    <div class="carousel-item hero-slide-2 text-center">
+      <div class="container animate__animated animate__fadeInUp">
+        <h1 class="display-4 fw-bold">Innovation & Excellence</h1>
+        <p>Des formations adaptées au marché du travail</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats" class="py-5 text-center">
+  <div class="container">
+    <h2 class="mb-5">Nos Chiffres Clés</h2>
+    <div class="row">
+      <div class="col-md-4"><div class="stat-card hvr-grow"><h3 class="counter" data-target="12">0</h3><p>Filières</p></div></div>
+      <div class="col-md-4"><div class="stat-card hvr-grow"><h3 class="counter" data-target="2500">0</h3><p>Lauréats</p></div></div>
+      <div class="col-md-4"><div class="stat-card hvr-grow"><h3 class="counter" data-target="18">0</h3><p>Nationalités</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMATIONS -->
+<section id="formations" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Nos Formations</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="card hvr-float-shadow"><div class="card-body"><h5>Développement Web</h5><p>Technologies web modernes.</p></div></div></div>
+      <div class="col-md-4"><div class="card hvr-float-shadow"><div class="card-body"><h5>Réseaux & Cybersécurité</h5><p>Sécurité des systèmes et réseaux.</p></div></div></div>
+      <div class="col-md-4"><div class="card hvr-float-shadow"><div class="card-body"><h5>Gestion des Entreprises</h5><p>Management et entrepreneuriat.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEEDBACKS -->
+<section id="feedbacks" class="py-5 text-white bg-dark text-center">
+  <div class="container">
+    <h2 class="mb-5">Témoignages</h2>
+    <div class="row">
+      <div class="col-md-4">“Une école qui m’a ouvert les portes du monde professionnel.”</div>
+      <div class="col-md-4">“Des professeurs compétents et un environnement motivant.”</div>
+      <div class="col-md-4">“La meilleure décision de ma carrière académique.”</div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section id="partners" class="py-5 bg-light text-center">
+  <div class="container">
+    <h2 class="mb-5">Nos Coopérations</h2>
+    <div class="row g-4">
+      <div class="col-md-3"><div class="partner-box hvr-bob">Entreprise A</div></div>
+      <div class="col-md-3"><div class="partner-box hvr-bob">Entreprise B</div></div>
+      <div class="col-md-3"><div class="partner-box hvr-bob">Université C</div></div>
+      <div class="col-md-3"><div class="partner-box hvr-bob">Startup D</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="bg-dark text-white text-center py-4">
+  <p>Meknès, Maroc | contact@supmt.ma</p>
+  <p>&copy; 2026 SUPMT</p>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+$(document).ready(function(){
+  $('.counter').each(function () {
+    var $this = $(this), target = $this.data('target');
+    $({ countNum: 0 }).animate({ countNum: target },{
+      duration: 3000,
+      easing: 'swing',
+      step: function () { $this.text(Math.floor(this.countNum)); },
+      complete: function () { $this.text(this.countNum); }
+    });
+  });
+});
+</script>
+
+</body>
+</html>
